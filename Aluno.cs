@@ -24,19 +24,19 @@ namespace Projeto3
             return (((Nota1 + Nota2)/2.0) + Nota3)/2.0;
         }
 
-        public void Situacao()
+        public string Situacao()
         {
             if(Media() >= 7.0)
             {
-                Console.WriteLine("Aprovado!");
+                return "Aprovado!";
             }
             else if(Media() >= 5)
             {
-                Console.WriteLine("Recuperação!");
+                return "Recuperação!";
             }
             else
             {
-                Console.WriteLine("Reprovado.");
+                return "Reprovado.";
             }
         }
     }
