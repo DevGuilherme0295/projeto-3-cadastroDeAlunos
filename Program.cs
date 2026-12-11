@@ -71,12 +71,14 @@ do
 
             default:
                 Console.WriteLine($"Opção inválida");
+                Console.ReadLine();
                 break;
         }
     }
     else
     {
         Console.WriteLine($"Entrada inválida.");
+        Console.ReadLine();
     }
 } while(entrada != "0");
 
