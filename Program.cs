@@ -43,7 +43,18 @@ if (Menu.TryParse(entrada, out Menu numero))
             break;
 
         case Menu.Buscar:
-            // falta implementar
+            Console.Write($"Digite o nome do aluno: ");
+            string nome = Console.ReadLine();
+            Aluno busca;
+            if (turma.Buscar(nome) != null)
+            {
+                busca = turma.Buscar(nome);
+                 Console.WriteLine($"{busca.Name} | média {busca.Media():F1} | {busca.Situacao}");
+            }
+            else
+            {
+                Console.WriteLine($"Nenhum aluno encontrado");
+            }
             break;
 
         case Menu.Sair:
