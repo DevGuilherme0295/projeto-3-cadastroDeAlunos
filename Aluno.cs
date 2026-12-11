@@ -21,7 +21,7 @@ namespace Projeto3
 
         public double Media()
         {
-            return (((Nota1 + Nota2)/2.0) + Nota3)/2.0;
+            return ((Nota1 + Nota2 + Nota3)/3.0);
         }
 
         public string Situacao()
